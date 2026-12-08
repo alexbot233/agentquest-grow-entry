@@ -1,0 +1,1 @@
+Add a streak progress bar to each AgentQuest profile that mints a new soulbound badge at 7, 30, and 100 daily check-ins, so holders return each day to keep their streak and earn the next badge mint.
